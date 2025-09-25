@@ -14499,3 +14499,7 @@ input.main-search-input::placeholder {
   width: 120px;
   height: auto;
 }/*# sourceMappingURL=main.css.map */
+
+.about-logo a img{
+  max-width: 60%;
+}
